@@ -1,7 +1,5 @@
 # review-pilot
 
-[![CI](https://github.com/abhishekfasate/review-pilot/actions/workflows/ci.yml/badge.svg)](https://github.com/abhishekfasate/review-pilot/actions)
-
 An AI code reviewer for GitHub pull requests. A tool-calling LLM agent (Groq) inspects a PR through the
 **GitHub MCP server** (metadata, diffs, existing comments), then writes a structured, severity-tagged review.
 Use it as a **CLI**, an **HTTP API**, a **GitHub webhook service**, or a **GitHub Actions step**.
